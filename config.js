@@ -30,6 +30,7 @@ export default {
 //  "pt-BR",
     "id",
     "pl",
+    "sk",
     "sv"
   ],
   apiCatalogPriority: null,

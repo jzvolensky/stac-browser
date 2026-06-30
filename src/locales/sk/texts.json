@@ -1,0 +1,448 @@
+{
+  "actions": {
+    "openIn": "Otvoriť v {service}"
+  },
+  "additionalActions": "Ďalšie akcie",
+  "additionalResources": "Ďalšie zdroje",
+  "anonymized": {
+    "title": "Anonymizované"
+  },
+  "assets": {
+    "alternate": {
+      "main": "Preferované"
+    },
+    "copyUrl": {
+      "generic": "Kopírovať URL",
+      "withSource": "Kopírovať URL pre {source}"
+    },
+    "currentlyShown": "Toto je asset, ktorý je práve zobrazený.",
+    "download": {
+      "generic": "Stiahnuť",
+      "withSource": "Stiahnuť z {source}"
+    },
+    "inItems": "Asset v položkách | Assety v položkách",
+    "role": {
+      "data": "Dáta",
+      "metadata": "Metadáta"
+    },
+    "showOnMap": "Zobraziť na mape",
+    "showThumbnail": "Zobraziť náhľad",
+    "shown": "zobrazené"
+  },
+  "authentication": {
+    "button": {
+      "login": "Prihlásiť sa",
+      "logout": "Odhlásiť sa",
+      "title": "Zadajte alebo aktualizujte svoje prihlasovacie údaje"
+    },
+    "chooseMethod": "Vyberte spôsob overenia",
+    "description": "Požadovaná stránka vyžaduje overenie. Zadajte svoje prihlasovacie údaje do textového poľa nižšie.",
+    "loggedOut": "Boli ste úspešne odhlásený. Toto okno teraz môžete zatvoriť.",
+    "password": "Heslo",
+    "required": "Vyžaduje sa overenie",
+    "schemeTypes": {
+      "apiKey": "API kľúč",
+      "http": "HTTP {scheme}",
+      "oauth2": "OAuth 2",
+      "openIdConnect": "OpenID Connect",
+      "s3": "S3",
+      "signedUrl": "Podpísaná URL"
+    },
+    "title": "Overenie",
+    "unauthorized": "Nemáte oprávnenie na prístup k týmto dátam. Prihláste sa, prosím.",
+    "unsupported": "Nepodporované",
+    "unsupportedLong": "Ľutujeme, metóda overenia {method} nie je v STAC Browser podporovaná.",
+    "user": "Používateľ"
+  },
+  "browse": "Prehliadať",
+  "cancel": "Zrušiť",
+  "catalog": {
+    "license": "Licencia",
+    "temporalExtent": "Časový rozsah"
+  },
+  "catalogs": {
+    "filterByTitle": "Filtrovať katalógy podľa názvu",
+    "filterByTitleAndMore": "Filtrovať katalógy podľa názvu, popisu alebo kľúčových slov",
+    "loadMore": "Načítať ďalšie...",
+    "noMatches": "Žiadne katalógy nezodpovedajú zadaným kritériám vyhľadávania."
+  },
+  "checkbox": {
+    "false": "nie",
+    "true": "áno"
+  },
+  "close": "Zatvoriť",
+  "copy": "Kopírovať",
+  "copyErrors": {
+    "permission": "Kopírovanie sa nepodarilo. Skontrolujte povolenia prehliadača.",
+    "unsupported": "Schránka nie je v tomto prehliadači dostupná."
+  },
+  "default": "Predvolené",
+  "defaultWithValue": "Predvolené ({value})",
+  "deprecated": "Zastarané",
+  "deprecation": {
+    "fallbackTitle": "Zobraziť",
+    "latestVersion": "Najnovšia verzia:",
+    "otherVersionsNotice": "Tento {type} *nie je* zastaraný, no k dispozícii sú aj iné verzie:",
+    "otherVersionsTitle": "K dispozícii sú ďalšie verzie",
+    "outdatedTitle": "Neaktuálne",
+    "predecessorVersion": "Predchádzajúca verzia:",
+    "successorVersion": "Nasledujúca verzia:",
+    "warning": "Upozorňujeme, že tento {type} je zastaraný a môže byť kedykoľvek odstránený. Jeho používanie by malo byť čo najskôr ukončené. Nepoužívajte ho v nových projektoch."
+  },
+  "description": "Popis",
+  "errors": {
+    "apiListRequested": "Požiadavka je neplatná. Priame požiadavky na koncové body /collections a .../items momentálne nie sú podporované.",
+    "authFailed": "Požiadavka zlyhala, zadané prihlasovacie údaje môžu byť nesprávne.",
+    "badRequest": "Požiadavka je neplatná. Príčinou môžu byť neplatné parametre, napr. vo vyhľadávacej požiadavke, alebo môže ísť o chybu v STAC Browser.",
+    "contactProvider": "Pre vyriešenie tohto problému kontaktujte prevádzkovateľa služby.",
+    "default": "Požadovanú stránku sa nepodarilo načítať.",
+    "forbidden": "Prihlasovacie údaje zadané pre túto požiadavku sú neplatné, napr. exspirovaný alebo neplatný API token. Zadajte iné údaje a skúste to znova.",
+    "invalidJsonObject": "Odpoveď nie je platný objekt JSON.",
+    "invalidStacCollections": "Odpoveď API nie je platným zoznamom STAC kolekcií.",
+    "invalidStacItems": "Odpoveď API nie je platným zoznamom STAC položiek.",
+    "labels": {
+      "cause": "Príčina:",
+      "code": "Kód chyby:",
+      "reason": "Dôvod:",
+      "requestURL": "URL požiadavky:"
+    },
+    "loadApiCollectionsFailed": "Kolekcie API sa nepodarilo načítať.",
+    "loadApiItemsFailed": "Položky API sa nepodarilo načítať.",
+    "loadFilteredItems": "Ľutujeme, načítanie filtrovaného zoznamu položiek zlyhalo.",
+    "loadItems": "Ľutujeme, načítanie zoznamu STAC položiek zlyhalo.",
+    "networkError": "Tento problém môže nastať, keď servery neumožňujú externý prístup cez webové prehliadače (napr. keď chýbajú hlavičky CORS). @:errors.contactProvider",
+    "noExternalAccess": "Prístup k externým katalógom nie je povolený!",
+    "notFound": "Požadovaný zdroj neexistuje. @:errors.contactProvider",
+    "serverError": "Na serveri sa vyskytol problém. @:errors.contactProvider",
+    "title": "Chyba",
+    "unauthorized": "Požiadavke chýbajú prihlasovacie údaje, napr. API token. Zadajte svoje údaje a skúste to znova."
+  },
+  "exampleCode": {
+    "title": "Ukážkový kód",
+    "storeAs": "Uložiť kód ako:",
+    "installDependencies": "Nainštalovať závislosti:"
+  },
+  "featureExperimental": "Táto funkcia je stále experimentálna a môže poskytovať neočakávané výsledky!",
+  "features": {
+    "empty": "Nie sú dostupné žiadne objekty.",
+    "noProperties": "Neboli poskytnuté žiadne vlastnosti.",
+    "title": "Objekt | Objekty"
+  },
+  "fullscreen": {
+    "exit": "Ukončiť režim celej obrazovky",
+    "exitLabel": "✕",
+    "show": "Otvoriť v režime celej obrazovky",
+    "showLabel": "⛶"
+  },
+  "goBack": {
+    "description": "Späť na {type}",
+    "label": "Späť"
+  },
+  "goToCollection": {
+    "description": "Prejsť na súvisiacu kolekciu",
+    "descriptionWithTitle": "@:goToCollection.description: {title}",
+    "label": "Kolekcia"
+  },
+  "goToParent": {
+    "description": "Prejsť na nadradenú položku",
+    "descriptionWithTitle": "@:goToParent.description: {title}",
+    "label": "Nahor"
+  },
+  "in": "v {catalog}",
+  "index": {
+    "api": "API",
+    "catalog": "Statický katalóg",
+    "load": "Načítať",
+    "selectStacIndex": "... alebo vyberte jeden z {stacIndex}:",
+    "specifyCatalog": "Zadajte STAC katalóg alebo API...",
+    "urlInvalid": "URL je neplatná.",
+    "urlMissingHost": "URL chýba hostiteľ.",
+    "urlMissingProtocol": "URL chýba protokol."
+  },
+  "items": {
+    "filter": "Filtre",
+    "hideFilter": "Skryť filtre",
+    "noTime": "Nie je zadaný čas",
+    "noneAvailableForCollection": "Pre túto kolekciu nie sú dostupné žiadne položky.",
+    "showFilter": "Zobraziť filtre"
+  },
+  "loading": "Načítava sa...",
+  "map": "Mapa",
+  "mapping": {
+    "attribution": {
+      "collapseLabel": "✕",
+      "description": "Uvedenie zdrojov",
+      "label": "i"
+    },
+    "bboxSelect": {
+      "add": "Kliknutím na mapu pridáte ohraničujúci rámček.",
+      "eastLon": "Východná zemepisná dĺžka",
+      "error": {
+        "incomplete": "Chýba súradnica",
+        "invalidLat": "Musí byť medzi -90 a 90",
+        "invalidLon": "Musí byť medzi -180 a 180",
+        "latOrder": "Južná zemepisná šírka musí byť menšia ako severná",
+        "lonOrder": "Západná zemepisná dĺžka musí byť menšia ako východná"
+      },
+      "northLat": "Severná zemepisná šírka",
+      "remove": "Kliknutím dovnútra ohraničujúceho rámčeka ho odstránite.",
+      "southLat": "Južná zemepisná šírka",
+      "westLon": "Západná zemepisná dĺžka"
+    },
+    "close": "Zatvoriť",
+    "fit": "Prispôsobiť rozsahu",
+    "layers": {
+      "base": "Podkladové vrstvy",
+      "footprint": "Stopa",
+      "title": "Vrstvy",
+      "unnamed": "Bez názvu #{id}"
+    },
+    "location": {
+      "description": "Prejsť na vašu polohu"
+    },
+    "nobasemap": "Nie sú dostupné žiadne podkladové mapy.",
+    "nodata": "V metadátach nie sú dostupné žiadne priestorové informácie.",
+    "zoom": {
+      "in": {
+        "description": "Priblížiť",
+        "label": "+"
+      },
+      "out": {
+        "description": "Oddialiť",
+        "label": "–"
+      }
+    }
+  },
+  "messageForSchemaError": "{message}, pre schému {schemaPath}",
+  "metadata": {
+    "general": "Všeobecné",
+    "title": "Metadáta"
+  },
+  "multiselect": {
+    "andMore": "a ďalšie {count}",
+    "deselectLabel": "Stlačením Enter odstránite",
+    "keywordsPlaceholder": "Vyberte kľúčové slová",
+    "placeholder": "Vyberte možnosť",
+    "selectLabel": "Stlačením Enter vyberiete",
+    "selectedLabel": "Vybrané"
+  },
+  "open": "Otvoriť",
+  "pagination": {
+    "first": "« Prvá",
+    "last": "Posledná »",
+    "next": "Ďalšia ›",
+    "previous": "‹ Predchádzajúca"
+  },
+  "poweredBy": "Poháňané {link}",
+  "programming": {
+    "csharp": "C#",
+    "java": "Java",
+    "javascript": "JavaScript",
+    "python": "Python",
+    "r": "R",
+    "rust": "Rust"
+  },
+  "protocol": {
+    "azure": "Microsoft Azure",
+    "file": "súborový systém (lokálny)",
+    "ftp": "FTP",
+    "gcs": "Google Cloud",
+    "oss": "Alibaba Cloud",
+    "s3": {
+      "amazonaws.com": "Amazon S3",
+      "default": "S3"
+    }
+  },
+  "providers": {
+    "email": "Poslať e-mail",
+    "homepage": "Prejsť na domovskú stránku",
+    "role": {
+      "host": "Hostiteľ",
+      "licensor": "Poskytovateľ licencie",
+      "processor": "Spracovateľ",
+      "producer": "Producent"
+    },
+    "title": "Poskytovateľ | Poskytovatelia"
+  },
+  "read": {
+    "less": "Zobraziť menej",
+    "more": "Čítať viac"
+  },
+  "reset": "Obnoviť",
+  "search": {
+    "addCollections": "Stlačením Enter pridáte kolekciu",
+    "addFilter": "Pridať filter",
+    "additionalFilters": "Ďalšie filtre",
+    "addItemIds": "Stlačením Enter pridáte ID položky",
+    "addSearchTerm": "Stlačením Enter pridáte hľadaný výraz",
+    "arrayInput": {
+      "addValue": "Stlačením Enter pridáte hodnotu",
+      "helpText": "Zadajte hodnotu(-y)"
+    },
+    "arrayContains": "Obsahuje všetky",
+    "arrayContainsDescription": "Pole obsahuje všetky zadané hodnoty",
+    "arrayContainedBy": "Je podmnožinou",
+    "arrayContainedByDescription": "Pole je podmnožinou zadaných hodnôt",
+    "arrayEquals": "Presne zodpovedá",
+    "arrayEqualsDescription": "Pole presne zodpovedá zadaným hodnotám (rovnaké prvky v ľubovoľnom poradí)",
+    "arrayOverlaps": "Obsahuje aspoň jednu",
+    "arrayOverlapsDescription": "Pole obsahuje aspoň jednu zo zadaných hodnôt",
+    "between": "medzi",
+    "betweenOperatorDescription": "Testuje, či číselná hodnota poľa leží v zadanom rozsahu. Zadaný rozsah je vrátane hraníc.",
+    "dateDescription": "Všetky časy v koordinovanom svetovom čase (UTC).",
+    "disabledDueToSingleDate": "Tento filter je vypnutý, pretože kolekcia má ako časový rozsah jeden dátum a čas.",
+    "enterCollections": "Zadajte jedno alebo viac ID kolekcií...",
+    "enterItemIds": "Zadajte jedno alebo viac ID položiek...",
+    "enterSearchTerms": "Zadajte jeden alebo viac hľadaných výrazov...",
+    "equalTo": "rovná sa",
+    "filterBySpatialExtent": "Filtrovať podľa priestorového rozsahu",
+    "filterCollection": "Filtrovať kolekciu",
+    "freeText": "Hľadané výrazy",
+    "freeTextDescription": "Hľadať aspoň jeden zo zadaných výrazov v poliach, ako sú názov a popis.",
+    "greaterThan": "väčšie ako",
+    "greaterThanEqual": "väčšie alebo rovné",
+    "in": "obsiahnuté v",
+    "inOperatorDescription": "Kontroluje, či je hodnota poľa niektorá zo zadaných hodnôt.",
+    "itemIds": "ID položiek",
+    "itemsPerPage": "Položiek na stránku",
+    "itemsPerPageDescription": "Počet položiek požadovaných na stránku, max. {maxItems} položiek.",
+    "lessThan": "menšie ako",
+    "lessThanEqual": "menšie alebo rovné",
+    "likeOperatorDescription": "Môžete použiť zástupné znaky. `_` zodpovedá jednému znaku, `%` zodpovedá ľubovoľnému počtu znakov. Ak chcete vyhľadať konkrétny zástupný znak, pridajte pred neho `\\`.",
+    "logical": {
+      "and": "Spĺňať všetky filtre (a)",
+      "or": "Spĺňať ktorýkoľvek filter (alebo)",
+      "not": "Negovať filter"
+    },
+    "matches": "zodpovedá",
+    "metaDescription": "Prehľadávajte ponuku dát z {title}.",
+    "modifyCriteria": "Upravte kritériá vyhľadávania.",
+    "noFurtherItemsFound": "Nie sú dostupné žiadne ďalšie položky.",
+    "noItemsFound": "Pre zadané filtre sa nenašli žiadne položky.",
+    "noOperatorsError": "STAC Browser nepodporuje žiadne operátory pre filter {queryable}.",
+    "noOptions": "Zatiaľ nič nezadané",
+    "notEqualTo": "nerovná sa",
+    "notFullySupported": "Nemusia byť podporované všetky možnosti.",
+    "notSupported": "Vyhľadávanie položiek nie je týmto API podporované.",
+    "placeholder": "Hľadať...",
+    "selectCollections": "Vyberte jednu alebo viac kolekcií...",
+    "selectDateRange": "Vyberte rozsah dátumov",
+    "selectForItemSearch": "Vybrať pre vyhľadávanie položiek",
+    "spatialExtent": "Priestorový rozsah",
+    "tabs": {
+      "collections": "Vyhľadávať kolekcie",
+      "items": "Vyhľadávať položky"
+    },
+    "temporalExtent": "Časový rozsah",
+    "title": "Vyhľadávanie",
+    "useInItemSearch": "Otvoriť kolekciu vo vyhľadávaní položiek | Otvoriť {count} kolekcií vo vyhľadávaní položiek"
+  },
+  "showMore": "Zobraziť viac...",
+  "sidebar": {
+    "switchCatalog": "Prepnúť katalóg"
+  },
+  "sort": {
+    "asc": {
+      "label": "Vzostupne",
+      "title": "Zoradiť vzostupne (A-Z)"
+    },
+    "desc": {
+      "label": "Zostupne",
+      "title": "Zoradiť zostupne (Z-A)"
+    },
+    "title": "Zoradiť"
+  },
+  "source": {
+    "conformanceClasses": "Triedy zhody",
+    "detailsAboutSource": "Podrobnosti o STAC zdroji",
+    "extension": "Rozšírenie",
+    "fileFormat": "Formát súboru",
+    "id": "ID",
+    "invalid": "Neplatné",
+    "label": "Zdroj",
+    "language": {
+      "label": "Jazyk: {currentLanguage}",
+      "onlyData": "V tomto jazyku sú dostupné iba dáta!",
+      "onlyUI": "V tomto jazyku je dostupné iba používateľské rozhranie!",
+      "switch": "Prepnúť jazyk"
+    },
+    "locatedAt": "Súbor STAC metadát sa nachádza na:",
+    "share": {
+      "bsky": "Bluesky",
+      "email": "E-mail",
+      "label": "Zdieľať",
+      "mastodon": "Mastodon.social",
+      "message": "{title} je dostupné na {url}",
+      "sharePageWithOthers": "Zdieľajte URL tejto stránky kdekoľvek chcete:",
+      "title": "Zdieľať",
+      "withOthers": "Zdieľať túto stránku s ostatnými",
+      "x": "X (Twitter)"
+    },
+    "stacExtension": "STAC rozšírenie",
+    "stacVersion": "STAC verzia",
+    "statistics": "Štatistiky",
+    "title": "Zdrojové dáta",
+    "valid": "Platné",
+    "validating": "Overuje sa...",
+    "validationNA": "neuvedené",
+    "validationParams": {
+      "additionalProperty": "ďalšia vlastnosť",
+      "allowedValue": "povolená hodnota",
+      "allowedValues": "povolené hodnoty",
+      "comparison": "porovnanie",
+      "depsCount": "počet",
+      "exclusive": "okrem hranice",
+      "failingKeyword": "zlyhávajúce kľúčové slovo",
+      "format": "formát",
+      "i": "prvá položka",
+      "j": "druhá položka",
+      "limit": "limit",
+      "maxContains": "obsahuje najviac",
+      "minContains": "obsahuje najmenej",
+      "missingProperty": "chýbajúca vlastnosť",
+      "multipleOf": "násobok",
+      "passingSchemas": "vyhovujúce schémy",
+      "pattern": "vzor",
+      "property": "vlastnosť",
+      "propertyName": "názov vlastnosti",
+      "type": "typ"
+    },
+    "validationReport": {
+      "disclaimer": "Správa o overení sa generuje na základe schém, ktoré často nie sú vyčerpávajúce. Preto nemusia pokrývať všetky aspekty špecifikácie STAC a jej rozšírení. Správa o overení nie je zárukou, že STAC entita je plne v súlade so špecifikáciou a jej rozšíreniami.",
+      "result": "Výsledok",
+      "title": "Správa o overení"
+    }
+  },
+  "stacAssets": "Asset | Assety",
+  "stacCatalog": "Katalóg | Katalógy",
+  "stacCollection": "Kolekcia | Kolekcie",
+  "stacItem": "Položka | Položky",
+  "submit": "Odoslať",
+  "switchToDarkMode": "Prepnúť na tmavý režim",
+  "switchToLightMode": "Prepnúť na svetlý režim",
+  "table": {
+    "emptyFilteredText": "Vašej požiadavke nezodpovedajú žiadne záznamy",
+    "emptyText": "Nie sú k dispozícii žiadne záznamy na zobrazenie",
+    "sort": {
+      "asc": "Kliknutím zoradíte vzostupne",
+      "clear": "Kliknutím zrušíte zoradenie",
+      "desc": "Kliknutím zoradíte zostupne"
+    }
+  },
+  "thumbnails": "Náhľady",
+  "tree": {
+    "moreCollectionPagesAvailable": "pre kolekciu sú dostupné ďalšie stránky",
+    "noChildren": "Nie sú dostupné žiadne podradené položky."
+  },
+  "view": {
+    "list": {
+      "label": "Zoznam",
+      "title": "Zobraziť ako zoznam"
+    },
+    "tiles": {
+      "label": "Dlaždice",
+      "title": "Zobraziť ako dlaždice"
+    },
+    "title": "Možnosti zobrazenia"
+  }
+}

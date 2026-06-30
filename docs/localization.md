@@ -23,6 +23,7 @@ The following languages are currently supported:
 - Japanese `ja`
 - Portuguese `pt` (Brazil `pt-BR`, Portugal `pt`)
 - Polish `pl`
+- Slovak `sk`
 - Swedish `sv`
 - Russian `ru`
 
@@ -44,6 +45,7 @@ The following contributors kindly provide the translations:
 - [@uba](https://github.com/uba): `pt-BR`
 - [@lovisasandgren](https://github.com/lovisasandgren): `sv`
 - [@gtitov](https://github.com/gtitov): `ru`
+- [@jzvolensky](https://github.com/jzvolensky): `sk`
 
 ## Adding a new language
 
